@@ -62,15 +62,17 @@ difficultyMap = [
 ]
 
 goalsMap = [
-    SettingModel("w", "star_way_spirits", "number"),
+    SettingModel("w", "star_way_chapters", "number"),
+	SettingModel("p", "star_way_spirits", "number"),
     SettingModel("r", "spirit_requirements", "number"),
-    SettingModel("@", "star_beam_spirits", "number"),
+    SettingModel("@", "star_beam_chapters", "number"),
+	SettingModel("$", "star_beam_spirits", "number"),
     SettingModel("#", "star_beam_power_stars", "number"),
     SettingModel("s", "shuffle_star_beam", "bool"),
     SettingModel("y", "seed_goal", "number"),
     SettingModel("?", "star_way_power_stars", "number"),
     SettingModel("!", "total_power_stars", "number"),
-    SettingModel("p", "power_star_hunt", "bool"),
+	SettingModel("x", "power_star_hunt", "bool"),
 ]
 
 itemPoolMap = [
